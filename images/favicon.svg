@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bambooGradSmall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3d7a4d"/>
+      <stop offset="100%" style="stop-color:#2d5a3d"/>
+    </linearGradient>
+    <linearGradient id="goldGradSmall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a574"/>
+      <stop offset="100%" style="stop-color:#c49564"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="48" height="48" rx="8" fill="#1a1a2e"/>
+  
+  <!-- Seal circle -->
+  <circle cx="24" cy="24" r="20" fill="none" stroke="#d4a574" stroke-width="1.5"/>
+  <circle cx="24" cy="24" r="17" fill="none" stroke="#d4a574" stroke-width="0.5" opacity="0.5"/>
+  
+  <!-- Bamboo -->
+  <g fill="url(#bambooGradSmall)">
+    <rect x="20" y="8" width="3" height="32" rx="1.5"/>
+    <ellipse cx="21.5" cy="18" rx="2" ry="0.8" fill="#2d5a3d"/>
+    <ellipse cx="21.5" cy="32" rx="2" ry="0.8" fill="#2d5a3d"/>
+    
+    <rect x="26" y="12" width="2.5" height="26" rx="1.25"/>
+    <ellipse cx="27.25" cy="24" rx="1.5" ry="0.6" fill="#2d5a3d"/>
+    
+    <!-- Leaves -->
+    <path d="M21.5 10 Q14 5 10 8 Q15 10 21.5 10" fill="url(#bambooGradSmall)"/>
+    <path d="M21.5 20 Q16 16 12 18 Q17 20 21.5 20" fill="url(#bambooGradSmall)"/>
+    <path d="M27 14 Q32 11 36 13 Q32 15 27 14" fill="url(#bambooGradSmall)"/>
+  </g>
+  
+  <!-- 福 character in seal style -->
+  <text x="24" y="27" font-family="serif" font-size="10" text-anchor="middle" fill="#d4a574" opacity="0.4">福</text>
+</svg>

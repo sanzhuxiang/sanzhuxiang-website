@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <!-- Bamboo gradient -->
+    <linearGradient id="bambooGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3d7a4d"/>
+      <stop offset="100%" style="stop-color:#2d5a3d"/>
+    </linearGradient>
+    
+    <!-- Seal red gradient -->
+    <linearGradient id="sealRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b3a3a"/>
+      <stop offset="100%" style="stop-color:#6b2a2a"/>
+    </linearGradient>
+    
+    <!-- Gold gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c49564"/>
+      <stop offset="50%" style="stop-color:#d4a574"/>
+      <stop offset="100%" style="stop-color:#c49564"/>
+    </linearGradient>
+    
+    <!-- Shadow filter -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <!-- Main container -->
+  <g filter="url(#shadow)">
+    <!-- Seal/Stamp - Left side -->
+    <g transform="translate(10, 10)">
+      <!-- Outer seal circle -->
+      <circle cx="40" cy="40" r="38" fill="none" stroke="#8b3a3a" stroke-width="2.5"/>
+      <!-- Inner seal circle -->
+      <circle cx="40" cy="40" r="34" fill="none" stroke="#8b3a3a" stroke-width="0.8"/>
+      
+      <!-- Seal text - 福 -->
+      <text x="40" y="48" font-family="serif" font-size="32" text-anchor="middle" fill="url(#sealRed)" font-weight="bold">福</text>
+      
+      <!-- Corner decorations -->
+      <g stroke="#8b3a3a" stroke-width="1.5" fill="none">
+        <path d="M2 20 L8 20 L8 14"/>
+        <path d="M78 20 L72 20 L72 14"/>
+        <path d="M2 60 L8 60 L8 66"/>
+        <path d="M78 60 L72 60 L72 66"/>
+      </g>
+    </g>
+    
+    <!-- Bamboo Icon - Center -->
+    <g transform="translate(95, 12)">
+      <!-- Bamboo stalks with gradient -->
+      <g fill="url(#bambooGrad)">
+        <!-- Main bamboo 1 -->
+        <rect x="15" y="5" width="8" height="72" rx="4"/>
+        <!-- Node 1 -->
+        <ellipse cx="19" cy="25" rx="5" ry="2" fill="#2d5a3d"/>
+        <ellipse cx="19" cy="50" rx="5" ry="2" fill="#2d5a3d"/>
+        
+        <!-- Main bamboo 2 -->
+        <rect x="30" y="15" width="6" height="58" rx="3"/>
+        <!-- Node 2 -->
+        <ellipse cx="33" cy="35" rx="4" ry="1.5" fill="#2d5a3d"/>
+        <ellipse cx="33" cy="55" rx="4" ry="1.5" fill="#2d5a3d"/>
+        
+        <!-- Small bamboo -->
+        <rect x="42" y="20" width="4" height="48" rx="2"/>
+        <ellipse cx="44" cy="40" rx="3" ry="1" fill="#2d5a3d"/>
+        
+        <!-- Leaves -->
+        <g fill="url(#bambooGrad)" stroke="#2d5a3d" stroke-width="0.3">
+          <!-- Leaf 1 - top left -->
+          <path d="M19 8 Q8 0 2 5 Q10 8 19 8"/>
+          <!-- Leaf 2 - top right -->
+          <path d="M19 8 Q28 2 35 5 Q28 10 19 8"/>
+          <!-- Leaf 3 - middle left -->
+          <path d="M19 28 Q10 22 5 26 Q12 28 19 28"/>
+          <!-- Leaf 4 - middle right -->
+          <path d="M19 30 Q26 25 32 28 Q26 32 19 30"/>
+          <!-- Leaf 5 - lower left -->
+          <path d="M19 52 Q8 46 3 50 Q10 54 19 52"/>
+          <!-- Leaf 6 - lower right -->
+          <path d="M33 38 Q42 34 48 37 Q42 40 33 38"/>
+        </g>
+      </g>
+    </g>
+    
+    <!-- Company Name - Right -->
+    <g transform="translate(155, 0)">
+      <!-- Main title -->
+      <text x="0" y="45" font-family="'Noto Serif SC', serif" font-size="42" font-weight="700" fill="#1a1a2e">三竹香</text>
+      
+      <!-- Subtitle -->
+      <text x="2" y="65" font-family="'Noto Sans SC', sans-serif" font-size="13" fill="#666" letter-spacing="6">文化传播</text>
+      
+      <!-- Decorative line -->
+      <line x1="0" y1="75" x2="80" y2="75" stroke="url(#goldGrad)" stroke-width="1" opacity="0.6"/>
+      
+      <!-- English subtitle -->
+      <text x="0" y="90" font-family="sans-serif" font-size="9" fill="#999" letter-spacing="2" opacity="0.7">SANZHU XIANG CULTURE</text>
+    </g>
+  </g>
+</svg>

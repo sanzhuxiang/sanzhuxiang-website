@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <defs>
+    <!-- Ink gradient -->
+    <linearGradient id="inkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d2d2d"/>
+      <stop offset="100%" style="stop-color:#1a1a1a"/>
+    </linearGradient>
+    <!-- Gold accent gradient -->
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c9a96e"/>
+      <stop offset="50%" style="stop-color:#e5d4b3"/>
+      <stop offset="100%" style="stop-color:#c9a96e"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Seal/Stamp circle - traditional Chinese red seal style -->
+  <rect x="6" y="6" width="48" height="48" rx="4" fill="none" stroke="#b54a32" stroke-width="2"/>
+  <rect x="10" y="10" width="40" height="40" rx="2" fill="none" stroke="#b54a32" stroke-width="0.5" opacity="0.6"/>
+  
+  <!-- Three bamboo stalks in seal style -->
+  <g stroke="#1a1a1a" stroke-width="0" fill="none">
+    <!-- Center bamboo - main -->
+    <path d="M28 14 L28 46" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+    <!-- Center bamboo nodes -->
+    <line x1="25" y1="22" x2="31" y2="22" stroke="#1a1a1a" stroke-width="1"/>
+    <line x1="25" y1="34" x2="31" y2="34" stroke="#1a1a1a" stroke-width="1"/>
+    <!-- Center bamboo leaves -->
+    <path d="M28 16 Q36 12 40 14" stroke="#1a1a1a" stroke-width="1.5" fill="none"/>
+    <path d="M28 16 Q20 12 16 14" stroke="#1a1a1a" stroke-width="1.5" fill="none"/>
+    <path d="M28 26 Q35 22 38 24" stroke="#1a1a1a" stroke-width="1.5" fill="none"/>
+    <path d="M28 26 Q21 22 18 24" stroke="#1a1a1a" stroke-width="1.5" fill="none"/>
+    
+    <!-- Left bamboo -->
+    <path d="M22 18 L22 42" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="19" y1="26" x2="25" y2="26" stroke="#1a1a1a" stroke-width="0.8"/>
+    <line x1="19" y1="36" x2="25" y2="36" stroke="#1a1a1a" stroke-width="0.8"/>
+    <path d="M22 20 Q16 17 13 18" stroke="#1a1a1a" stroke-width="1.2" fill="none"/>
+    <path d="M22 30 Q17 27 14 28" stroke="#1a1a1a" stroke-width="1.2" fill="none"/>
+    
+    <!-- Right bamboo -->
+    <path d="M34 20 L34 40" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+    <line x1="31" y1="27" x2="37" y2="27" stroke="#1a1a1a" stroke-width="0.8"/>
+    <line x1="31" y1="35" x2="37" y2="35" stroke="#1a1a1a" stroke-width="0.8"/>
+    <path d="M34 22 Q40 19 43 20" stroke="#1a1a1a" stroke-width="1.2" fill="none"/>
+    <path d="M34 32 Q39 29 42 30" stroke="#1a1a1a" stroke-width="1.2" fill="none"/>
+  </g>
+  
+  <!-- Company name - elegant serif -->
+  <text x="65" y="28" font-family="STSong, SimSun, serif" font-size="24" font-weight="bold" fill="#1a1a1a" letter-spacing="4">三竹香</text>
+  <text x="66" y="46" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#666" letter-spacing="6">文化</text>
+  
+  <!-- Decorative gold line -->
+  <line x1="65" y1="50" x2="120" y2="50" stroke="url(#goldAccent)" stroke-width="0.8" opacity="0.7"/>
+  
+  <!-- Small decorative dot -->
+  <circle cx="125" cy="50" r="1.5" fill="#c9a96e" opacity="0.7"/>
+</svg>

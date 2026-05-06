@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品服务 - 三竹香文化</title>
+    <meta name="description" content="三竹香文化为您提供八字命理、紫微斗数、奇门遁甲、风水堪舆等多元服务">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="三竹香文化" class="logo-img" width="40" height="40">
+                <span class="logo-text">三竹香文化</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">首页</a>
+                <a href="about.html" class="nav-link">关于我们</a>
+                <a href="services.html" class="nav-link active">产品服务</a>
+                <a href="contact.html" class="nav-link">联系我们</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title fade-in">产品服务</h1>
+            <p class="page-desc fade-in" style="--delay: 0.2s">命理咨询 · 风水堪舆 · 线上课程</p>
+        </div>
+    </section>
+
+    <!-- 服务概览 -->
+    <section class="section services-overview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">服务概览</span>
+                <h2 class="section-title">我们的服务项目</h2>
+                <p class="section-desc">涵盖命理分析、风水堪舆、婚恋配对、事业指导等多元服务</p>
+            </div>
+            <div class="services-overview-grid">
+                <div class="service-overview-card fade-up">
+                    <div class="service-overview-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M20 32h24M32 20v24" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>八字命理</h3>
+                    <p>出生八字详批解析</p>
+                    <span class="service-price">680元起</span>
+                </div>
+                <div class="service-overview-card fade-up" style="--delay: 0.1s">
+                    <div class="service-overview-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="32" cy="32" r="12" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="32" cy="26" r="3" fill="currentColor"/>
+                            <circle cx="32" cy="38" r="3" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>紫微斗数</h3>
+                    <p>星曜解读人生剧本</p>
+                    <span class="service-price">880元起</span>
+                </div>
+                <div class="service-overview-card fade-up" style="--delay: 0.2s">
+                    <div class="service-overview-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <rect x="12" y="12" width="40" height="40" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M12 32h40M32 12v40" stroke="currentColor" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h3>奇门遁甲</h3>
+                    <p>时空密码决策指导</p>
+                    <span class="service-price">980元起</span>
+                </div>
+                <div class="service-overview-card fade-up" style="--delay: 0.3s">
+                    <div class="service-overview-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M32 8L8 56h48L32 8z" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M32 24v16M24 40h16" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>风水堪舆</h3>
+                    <p>阳宅阴宅布局调理</p>
+                    <span class="service-price">面议</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 八字命理服务 -->
+    <section class="section service-detail" id="bazi">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content fade-up">
+                    <span class="section-tag">命理咨询</span>
+                    <h2>八字命理</h2>
+                    <p class="service-intro">八字，又称四柱命理，是以一个人出生时的年、月、日、时四个时间点为基础，通过天干地支的组合来分析命运走势的古老智慧。</p>
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <h4>服务内容</h4>
+                            <ul>
+                                <li>命局综合分析</li>
+                                <li>事业财运解读</li>
+                                <li>感情婚姻分析</li>
+                                <li>健康运势提示</li>
+                                <li>大运流年推演</li>
+                                <li>用神建议调理</li>
+                            </ul>
+                        </div>
+                        <div class="service-feature">
+                            <h4>适合人群</h4>
+                            <ul>
+                                <li>想了解自身命运走向</li>
+                                <li>事业遇到瓶颈期</li>
+                                <li>感情婚姻困惑</li>
+                                <li>重大决策前参考</li>
+                                <li>想了解子女运势</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="service-price-detail">
+                        <div class="price-item">
+                            <span class="price-name">基础分析</span>
+                            <span class="price-value">680元/项</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-name">全面详批</span>
+                            <span class="price-value">1280元</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-name">年度顾问</span>
+                            <span class="price-value">3880元/年</span>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">预约咨询</a>
+                </div>
+                <div class="service-detail-visual fade-up" style="--delay: 0.2s">
+                    <div class="service-visual-img">
+                        <svg viewBox="0 0 400 350" fill="none">
+                            <rect width="400" height="350" fill="#1a1a2e"/>
+                            <g transform="translate(200, 175)">
+                                <!-- 天干地支意象 -->
+                                <circle r="100" stroke="#d4a574" stroke-width="1" fill="none" opacity="0.3"/>
+                                <circle r="80" stroke="#d4a574" stroke-width="1" fill="none" opacity="0.4"/>
+                                <circle r="60" stroke="#d4a574" stroke-width="1" fill="none" opacity="0.5"/>
+                                
+                                <!-- 四柱意象 -->
+                                <g stroke="#d4a574" stroke-width="2" opacity="0.6">
+                                    <!-- 年柱 -->
+                                    <line x1="0" y1="-80" x2="0" y2="-50"/>
+                                    <text x="0" y="-85" text-anchor="middle" fill="#d4a574" font-size="12">年</text>
+                                    <!-- 月柱 -->
+                                    <line x1="80" y1="0" x2="50" y2="0"/>
+                                    <text x="90" y="5" text-anchor="middle" fill="#d4a574" font-size="12">月</text>
+                                    <!-- 日柱 -->
+                                    <line x1="0" y1="80" x2="0" y2="50"/>
+                                    <text x="0" y="95" text-anchor="middle" fill="#d4a574" font-size="12">日</text>
+                                    <!-- 时柱 -->
+                                    <line x1="-80" y1="0" x2="-50" y2="0"/>
+                                    <text x="-90" y="5" text-anchor="middle" fill="#d4a574" font-size="12">时</text>
+                                </g>
+                                
+                                <!-- 中心太极 -->
+                                <circle r="30" fill="#d4a574" opacity="0.2"/>
+                                <path d="M0 -15 A7.5 7.5 0 0 1 0 0 A7.5 7.5 0 0 0 0 15 A15 15 0 0 1 0 -15" fill="#d4a574" opacity="0.4"/>
+                                <circle cy="-7.5" r="4" fill="#1a1a2e"/>
+                                <circle cy="7.5" r="4" stroke="#d4a574" stroke-width="1.5" fill="none"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 紫微斗数服务 -->
+    <section class="section service-detail service-detail-reverse" id="ziwei">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-visual fade-up">
+                    <div class="service-visual-img">
+                        <svg viewBox="0 0 400 350" fill="none">
+                            <rect width="400" height="350" fill="#1a1a2e"/>
+                            <g transform="translate(200, 175)">
+                                <!-- 十二宫位 -->
+                                <g stroke="#d4a574" stroke-width="1" fill="none" opacity="0.4">
+                                    <circle r="120"/>
+                                    <circle r="90"/>
+                                    <circle r="60"/>
+                                </g>
+                                
+                                <!-- 星曜意象 -->
+                                <g fill="#d4a574">
+                                    <circle cx="0" cy="-100" r="8" opacity="0.8"/>
+                                    <circle cx="86" cy="-50" r="6" opacity="0.6"/>
+                                    <circle cx="86" cy="50" r="6" opacity="0.6"/>
+                                    <circle cx="0" cy="100" r="8" opacity="0.8"/>
+                                    <circle cx="-86" cy="50" r="6" opacity="0.6"/>
+                                    <circle cx="-86" cy="-50" r="6" opacity="0.6"/>
+                                </g>
+                                
+                                <!-- 连接线 -->
+                                <g stroke="#d4a574" stroke-width="1" opacity="0.3">
+                                    <line x1="0" y1="-100" x2="86" y2="-50"/>
+                                    <line x1="86" y1="-50" x2="86" y2="50"/>
+                                    <line x1="86" y1="50" x2="0" y2="100"/>
+                                    <line x1="0" y1="100" x2="-86" y2="50"/>
+                                    <line x1="-86" y1="50" x2="-86" y2="-50"/>
+                                    <line x1="-86" y1="-50" x2="0" y2="-100"/>
+                                </g>
+                                
+                                <!-- 中心 -->
+                                <circle r="30" fill="#d4a574" opacity="0.15"/>
+                                <text x="0" y="5" text-anchor="middle" fill="#d4a574" font-size="10" opacity="0.8">紫微</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+                <div class="service-detail-content fade-up" style="--delay: 0.2s">
+                    <span class="section-tag">命理咨询</span>
+                    <h2>紫微斗数</h2>
+                    <p class="service-intro">紫微斗数是中国传统命理学中三大体系之一，以星曜组合来解读人生。与八字相比，紫微斗数更注重宫位和星曜的互动，能更直观地展现人生的各个面向。</p>
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <h4>服务内容</h4>
+                            <ul>
+                                <li>命宫整体分析</li>
+                                <li>十二宫位解读</li>
+                                <li>十四正曜分析</li>
+                                <li>四化飞星技法</li>
+                                <li>大限流年分析</li>
+                            </ul>
+                        </div>
+                        <div class="service-feature">
+                            <h4>服务特色</h4>
+                            <ul>
+                                <li>图表直观呈现</li>
+                                <li>详细文字解读</li>
+                                <li>针对性建议</li>
+                                <li>后续答疑服务</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="service-price-detail">
+                        <div class="price-item">
+                            <span class="price-name">命盘分析</span>
+                            <span class="price-value">880元</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-name">流年分析</span>
+                            <span class="price-value">680元/年</span>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">预约咨询</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 奇门遁甲服务 -->
+    <section class="section service-detail" id="qimen">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content fade-up">
+                    <span class="section-tag">决策咨询</span>
+                    <h2>奇门遁甲</h2>
+                    <p class="service-intro">奇门遁甲是中国古代最高层次的预测学之一，被誉为"帝王之学"。它以时间、空间为框架，通过九宫八卦的组合来分析时空能量分布，为重大决策提供参考依据。</p>
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <h4>服务内容</h4>
+                            <ul>
+                                <li>事情吉凶判断</li>
+                                <li>最佳时间选择</li>
+                                <li>方位吉凶分析</li>
+                                <li>趋避建议指导</li>
+                                <li>事态发展预测</li>
+                            </ul>
+                        </div>
+                        <div class="service-feature">
+                            <h4>适用场景</h4>
+                            <ul>
+                                <li>商业决策</li>
+                                <li>项目启动</li>
+                                <li>婚嫁择日</li>
+                                <li>出行方位</li>
+                                <li>合作洽谈</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="service-price-detail">
+                        <div class="price-item">
+                            <span class="price-name">单事预测</span>
+                            <span class="price-value">980元</span>
+                        </div>
+                        <div class="price-item">
+                            <span class="price-name">年度预测</span>
+                            <span class="price-value">2880元</span>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">预约咨询</a>
+                </div>
+                <div class="service-detail-visual fade-up" style="--delay: 0.2s">
+                    <div class="service-visual-img">
+                        <svg viewBox="0 0 400 350" fill="none">
+                            <rect width="400" height="350" fill="#1a1a2e"/>
+                            <g transform="translate(200, 175)">
+                                <!-- 九宫格 -->
+                                <g stroke="#d4a574" stroke-width="1.5" opacity="0.5">
+                                    <rect x="-120" y="-120" width="240" height="240"/>
+                                    <line x1="-40" y1="-120" x2="-40" y2="120"/>
+                                    <line x1="40" y1="-120" x2="40" y2="120"/>
+                                    <line x1="-120" y1="-40" x2="120" y2="-40"/>
+                                    <line x1="-120" y1="40" x2="120" y2="40"/>
+                                </g>
+                                
+                                <!-- 八卦符号 -->
+                                <g fill="#d4a574" opacity="0.4" font-size="16" text-anchor="middle">
+                                    <text x="0" y="-80">乾</text>
+                                    <text x="80" y="-80">兑</text>
+                                    <text x="80" y="5">离</text>
+                                    <text x="80" y="85">震</text>
+                                    <text x="0" y="85">巽</text>
+                                    <text x="-80" y="85">坎</text>
+                                    <text x="-80" y="5">艮</text>
+                                    <text x="-80" y="-80">坤</text>
+                                </g>
+                                
+                                <!-- 中心 -->
+                                <circle r="30" fill="#d4a574" opacity="0.2"/>
+                                <circle r="15" stroke="#d4a574" stroke-width="1" fill="none" opacity="0.6"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 风水堪舆服务 -->
+    <section class="section service-detail service-detail-reverse" id="fengshui">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-visual fade-up">
+                    <div class="service-visual-img">
+                        <svg viewBox="0 0 400 350" fill="none">
+                            <rect width="400" height="350" fill="#1a1a2e"/>
+                            <g transform="translate(200, 175)">
+                                <!-- 罗盘意象 -->
+                                <circle r="130" stroke="#d4a574" stroke-width="1" fill="none" opacity="0.2"/>
+                                <circle r="110" stroke="#d4a574" stroke-width="1" fill="none" opacity="0.3"/>
+                                <circle r="90" stroke="#d4a574" stroke-width="1.5" fill="none" opacity="0.4"/>
+                                
+                                <!-- 方位线 -->
+                                <g stroke="#d4a574" stroke-width="1" opacity="0.3">
+                                    <line x1="0" y1="-130" x2="0" y2="130"/>
+                                    <line x1="-130" y1="0" x2="130" y2="0"/>
+                                    <line x1="-92" y1="-92" x2="92" y2="92"/>
+                                    <line x1="92" y1="-92" x2="-92" y2="92"/>
+                                </g>
+                                
+                                <!-- 四象 -->
+                                <g fill="#d4a574" opacity="0.5" font-size="14" text-anchor="middle">
+                                    <text x="0" y="-95">北</text>
+                                    <text x="0" y="105">南</text>
+                                    <text x="-105" y="5">东</text>
+                                    <text x="105" y="5">西</text>
+                                </g>
+                                
+                                <!-- 中心山峦 -->
+                                <path d="M-60 40 Q-30 0 0 -20 Q30 0 60 40 L60 60 L-60 60 Z" fill="#d4a574" opacity="0.3"/>
+                                <path d="M-30 50 Q0 20 30 50" stroke="#d4a574" stroke-width="1" fill="none" opacity="0.5"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+                <div class="service-detail-content fade-up" style="--delay: 0.2s">
+                    <span class="section-tag">堪舆服务</span>
+                    <h2>风水堪舆</h2>
+                    <p class="service-intro">风水学是中华民族传统文化的瑰宝，通过对环境气场的分析和调理，达到趋吉避凶、改善运势的目的。我们提供阳宅风水布局调理、办公室风水规划等服务。</p>
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <h4>服务内容</h4>
+                            <ul>
+                                <li>家居风水诊断</li>
+                                <li>布局调理方案</li>
+                                <li>色彩五行建议</li>
+                                <li>摆件方位指导</li>
+                                <li>装修风水建议</li>
+                            </ul>
+                        </div>
+                        <div class="service-feature">
+                            <h4>服务范围</h4>
+                            <ul>
+                                <li>住宅阳宅</li>
+                                <li>办公室风水</li>
+                                <li>商铺店面</li>
+                                <li>工厂企业</li>
+                                <li>阴宅选址</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="service-note">
+                        <p>风水服务需实地勘察或提供详细平面图，具体费用视情况而定，欢迎咨询</p>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">预约咨询</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 线上课程 -->
+    <section class="section courses-section" id="courses">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">线上课程</span>
+                <h2 class="section-title">系统化学习体系</h2>
+                <p class="section-desc">从入门到精通，专业课程助您掌握国学命理知识</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card-new fade-up">
+                    <div class="course-header">
+                        <span class="course-level">入门</span>
+                        <span class="course-price">199元</span>
+                    </div>
+                    <h3>八字入门十二讲</h3>
+                    <p>从零开始，八字基础知识详解，干支五行十神基础</p>
+                    <ul class="course-features">
+                        <li>干支基础与五行生克</li>
+                        <li>日主强弱判断方法</li>
+                        <li>十神含义与象征</li>
+                        <li>大运流年基础概念</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">咨询报名</a>
+                </div>
+                <div class="course-card-new featured fade-up" style="--delay: 0.15s">
+                    <div class="course-badge">热门推荐</div>
+                    <div class="course-header">
+                        <span class="course-level">进阶</span>
+                        <span class="course-price">399元</span>
+                    </div>
+                    <h3>八字实战进阶班</h3>
+                    <p>深入学习格局判断，用神选取，实战案例分析</p>
+                    <ul class="course-features">
+                        <li>格局理论与用神选取</li>
+                        <li>六亲关系详细分析</li>
+                        <li>事业财运判断技巧</li>
+                        <li>50+实战案例演练</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">咨询报名</a>
+                </div>
+                <div class="course-card-new fade-up" style="--delay: 0.3s">
+                    <div class="course-header">
+                        <span class="course-level">进阶</span>
+                        <span class="course-price">499元</span>
+                    </div>
+                    <h3>紫微斗数专修</h3>
+                    <p>十四正曜解读，斗数四化飞星技法</p>
+                    <ul class="course-features">
+                        <li>十二宫位含义详解</li>
+                        <li>十四正曜组合分析</li>
+                        <li>四化飞星技法</li>
+                        <li>流年推演实操</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">咨询报名</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">常见问题</span>
+                <h2 class="section-title">您可能想了解</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item fade-up">
+                    <h3 class="faq-question">咨询是如何进行的？线上还是线下？</h3>
+                    <p class="faq-answer">我们主要通过微信语音或视频进行咨询，方便快捷，效果同样有保障。您也可以选择电话咨询。</p>
+                </div>
+                <div class="faq-item fade-up" style="--delay: 0.1s">
+                    <h3 class="faq-question">咨询需要提供什么信息？</h3>
+                    <p class="faq-answer">八字咨询需要提供：姓名、性别、出生年月日时（阳历/阴历）、出生地点。风水咨询需要提供详细的平面图或实地勘察。</p>
+                </div>
+                <div class="faq-item fade-up" style="--delay: 0.2s">
+                    <h3 class="faq-question">我没有国学基础，能参加课程吗？</h3>
+                    <p class="faq-answer">当然可以！我们的课程从入门开始设计，即使您完全不了解国学也能轻松学习。同时我们也有进阶课程供有基础的学员选择。</p>
+                </div>
+                <div class="faq-item fade-up" style="--delay: 0.3s">
+                    <h3 class="faq-question">课程有效期是多久？</h3>
+                    <p class="faq-answer">所有课程购买后永久有效，您可以随时复习。同时我们会定期更新内容，学员可免费获取更新。</p>
+                </div>
+                <div class="faq-item fade-up" style="--delay: 0.4s">
+                    <h3 class="faq-question">如何付款？有退款保障吗？</h3>
+                    <p class="faq-answer">我们支持微信、支付宝转账等方式付款。咨询服务付款后未进行可退款，课程购买后7天内如不满意可申请退款。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta cta-new">
+        <div class="container">
+            <div class="cta-content fade-up">
+                <h2>准备好开始了吗？</h2>
+                <p>无论您有任何问题，我们都在这里为您解答</p>
+                <div class="cta-contact">
+                    <div class="cta-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3"/>
+                        </svg>
+                        <span>131-4008-5926</span>
+                    </div>
+                    <div class="cta-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        <span>微信：sanzhuxiang</span>
+                    </div>
+                </div>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-primary btn-lg">立即咨询</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">竹</span>
+                        <span class="logo-text">三竹香文化</span>
+                    </a>
+                    <p class="footer-desc">传承千年智慧，解读命运密码</p>
+                </div>
+                <div class="footer-links">
+                    <h4>导航</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="services.html">产品服务</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>服务</h4>
+                    <ul>
+                        <li><a href="services.html">八字命理</a></li>
+                        <li><a href="services.html">紫微斗数</a></li>
+                        <li><a href="services.html">奇门遁甲</a></li>
+                        <li><a href="services.html">风水堪舆</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>461436945@qq.com</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72"/>
+                            </svg>
+                            <span>131-4008-5926</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 三竹香文化. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
